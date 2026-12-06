@@ -5,6 +5,6 @@ A bakery website showcasing the brand story, delicious menu items, specialty tre
  * HTML
  * CSS
 # Group Members
- * Ahmad Ashraf
- * Hadia Ashfaq
- * Meerab Faisa
+ * Ahmad Ashraf  26F-3060
+ * Hadia Ashfaq  26F-3048
+ * Meerab Faisal 26F-3077
